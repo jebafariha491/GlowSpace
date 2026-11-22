@@ -7,11 +7,9 @@ Walk around the room with the keyboard and mouse, switch the lights on and off, 
 
 ## Demo video
 
-[![▶ Watch the full project demo](https://img.shields.io/badge/▶_Watch_Full_Project_Demo-Google_Drive-red?style=for-the-badge)](https://drive.google.com/file/d/1POXmOaYgrIuE5xzjqnd8zUHD06CzSbYH/view?usp=drive_link)
+[Watch the full project demo](https://drive.google.com/file/d/1POXmOaYgrIuE5xzjqnd8zUHD06CzSbYH/view?usp=drive_link)
 
-[![Click to watch the demo](Prototype/overview.png)](https://drive.google.com/file/d/1POXmOaYgrIuE5xzjqnd8zUHD06CzSbYH/view?usp=drive_link)
-
-*Click the button or the picture above to watch the full walkthrough: walking through the room, the ceiling fan spinning up, the sliding door opening, and the lights switching on and off.*
+*Click here to watch the full walkthrough: walking through the room, the ceiling fan spinning up, the sliding door opening, and the lights switching on and off.*
 
 ## Screenshots
 
